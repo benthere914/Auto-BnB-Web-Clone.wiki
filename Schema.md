@@ -1,0 +1,1 @@
+![Schema Image](https://github.com/benthere914/solo-project/blob/main/Schema.png)
