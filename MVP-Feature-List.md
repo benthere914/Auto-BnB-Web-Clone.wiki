@@ -25,9 +25,10 @@ CarBnB is a platform that allow users to rent their cars, and rent out other car
 
 ## Car Spots
 * Logged in users can create new car spots
-* All users can view available car spots
+* All users can view car spots
 * Authenticated users can edit their car spots
 * Authenticated users can delete their car spots
+* Authenticated users can reserve a car spot
 
 ## Rating
 * Logged in users can add a rating
@@ -40,3 +41,8 @@ CarBnB is a platform that allow users to rent their cars, and rent out other car
 * Authenticated users can delete their review
 * All users can view average rating
 * All users can view reviews
+
+## Money
+* Authenticated users can view their balance
+* Authenticated users can add to their balance
+* Authenticated users can spend money from their balance
